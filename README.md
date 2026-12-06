@@ -65,7 +65,7 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee) D.C. machine experiment and paste screenshots showing the circuit, meter readings and plotted characteristics.
 
 ### A. Open circuit test – simulation
-<img width="1063" height="1600" alt="image" src="https://github.com/user-attachments/assets/8491731f-ad9a-4d5d-9ba1-775ed60b5194" />
+<img width="2649" height="1838" alt="IMG_20261206_183526622~2" src="https://github.com/user-attachments/assets/16452f0b-f8db-472c-9565-fc06f6a92b57" />
 
 <img width="692" height="556" alt="image" src="https://github.com/user-attachments/assets/8cf12d76-4308-4ebf-9572-aba118559187" />
 
@@ -73,7 +73,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
-<img width="1099" height="1600" alt="image" src="https://github.com/user-attachments/assets/b68149d6-c2d1-4773-adb3-f97bb9a4878b" />
+<img width="2484" height="1722" alt="IMG_20261206_183550317~2" src="https://github.com/user-attachments/assets/e3b46098-7e4c-459d-bd4a-8b76fde1869f" />
 
  <img width="1697" height="778" alt="image" src="https://github.com/user-attachments/assets/38945915-8050-4d3b-8a31-3e53f61b8b2c" />
 
@@ -117,14 +117,16 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-<img width="1245" height="1600" alt="image" src="https://github.com/user-attachments/assets/4615c98c-1e06-46d3-b5df-b74c35ae39c5" />
+<img width="1690" height="3012" alt="IMG_20261206_184205361~2" src="https://github.com/user-attachments/assets/b9f52d64-60cc-4f06-8866-7457af778c92" />
 
 <img width="988" height="1396" alt="image" src="https://github.com/user-attachments/assets/66f7a395-34ba-4064-a501-0a9fa76b4c7a" />
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
-<img width="1063" height="1600" alt="image" src="https://github.com/user-attachments/assets/8f767c9d-aa93-4fdc-89fc-36d80dbbf0f2" />
+
+<img width="1814" height="3027" alt="IMG_20261206_184213090~2" src="https://github.com/user-attachments/assets/78840424-cfee-486e-b00d-50e54a4bc34f" />
+
 <img width="1016" height="1397" alt="image" src="https://github.com/user-attachments/assets/bbb022c9-a30e-43d7-b83e-e165ffbece92" />
 
 
